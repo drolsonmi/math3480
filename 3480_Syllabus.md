@@ -1,12 +1,13 @@
-# MATH 3480 – Machine Learning
+# MATH 3480 – Machine Learning - Spring 2027
+
 ## Contact Information
-| MATH 3480       | Spring 2026                                                          |
-| :-------------- | :------------------------------------------------------------------- |
-| Professor       | Dr. Michael E. Olson                                                 |
-| Email           | michael.olson2@snow.edu                                              |
-| Office          | GRSC 312                                                             |
-| Office Hours    | MW 10:00 am - 11:30 am (in office)<br>TR 1:30 pm - 2:30 pm (virtual) |
-| Microsoft Teams | Can send me a direct message using my email address                  |
+| MATH 3480       | Spring 2027                                                           |
+| :-------------- | :-------------------------------------------------------------------- |
+| Professor       | Dr. Michael E. Olson                                                  |
+| Email           | michael.olson2@snow.edu                                               |
+| Office          | GRSC 312                                                              |
+| Office Hours    | MW 10:00 am - 12:30 am (in office) or by appointment (can do virtual) |
+| Microsoft Teams | Can send me a direct message using my email address                   |
 
 ## Course Information
 Course information is available on the Snow College Website:
@@ -18,27 +19,29 @@ Course information is available on the Snow College Website:
 * Students must have access to a Python environment
     * Students are welcome to use Python from an online environment (such as Google Colaboratory), but assignments will work more smoothly if it is installed on personal machines
 
+All lecture materials and assignment files are available on the [MATH 3480 GitHub Page](https://github.com/drolsonmi/math3480/)
+
+## Course Schedule
+The course schedule is posted on the [MATH 3480 Course Schedule Page](https://github.com/drolsonmi/math3080/blob/main/3480_Schedule.md)
+
 ## Grading Policy
 | Assignment   | Percentage of Grade |
 | :----------- | :-----------------: |
 | Homework     | 20%                 |
 | Projects     | 40%                 |
-| Midterm Exam | 20%                 |
-| Final Exam   | 20%                 |
+| Exams        | 40%                 |
 
 ### Assignment Overview
-__Homework__ will be assigned occasionally throughout the course to give practice in Machine Learning techniques.
+__Homework__ will be assigned frequently throughout the course to give practice in Machine Learning techniques through Canvas.
 
-__Projects__ will be assigned to challenge the student and to check the student’s understanding of the material.
+__Projects__ will be assigned for the major topics of the course. These will be opportunities for you to apply what you are learning in lecture and in the homework in a more realistic scenario. These will also be one of the main indicators that you understand the material.
 
-A __Midterm Exam__ will be given before Spring Break. It will cover material from the beginning of the semester to that point to test application of techniques discussed.
-
-A __Final Exam__ will cover some questions regarding what has been learned during the semester, as well as opportunities to demonstrate techniques learned through the semester.
+There will be two __midterm exams__ throughout the semester. Exam 1 will cover material from the beginning of the semester up until that point. Exam 2 will cover material discussed after Exam 1. A __final exam__ will be administered in the classroom during finals week. This will be a comprehensive exam covering material from the entire semester, including projects.
 
 ### Late Policy
-All __homework assignments__ and __class projects__ will be accepted for 70% credit for one week after the due date. Homework submitted one week after the due date or later will not be accepted. Class activities will not be accepted after the due date unless it is discussed with me before the due date.
+All __homework assignments__ and __projects__ will be accepted for 70% credit for one week after the due date. Homework submitted one week after the due date or later will not be accepted.
 
-I understand that emergencies happen. As such __I will waive the late penalty for up to 3 late homework assignments__. Otherwise, late homework submissions need to be discussed with me prior to the due date to avoid the late penalty.
+I understand that emergencies happen. As such __I will waive the late penalty for up to 3 late homework assignments__. Otherwise, late homework submissions need to be discussed with me prior to the due date to avoid the late penalty. All late assignments must be completed no later than one week before the final day of instruction.
 
 All exams must be taken in the allotted time. If you cannot take the exam in the requested time, then you must coordinate with me *no later than one week before the exam is due*.
 
@@ -57,4 +60,4 @@ Throughout the semester, you may only use generative AI when I provide specific 
 As the instructor, I reserve the right to disqualify homework, project, and exam scores from the grade if there is evidence of improper AI use. If improper AI use is suspected, I may call you in to discuss the situation. __Remember that you are in charge of your own education__. Do not cheat yourself just to make life easy. You won't have that chance in the professional world.
 
 ## Policies
-For additional policies, check the Simple Syllabus in Canvas
+For additional policies, look for the `Simple Syllabus` link in Canvas

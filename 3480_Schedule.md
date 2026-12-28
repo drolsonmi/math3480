@@ -48,8 +48,8 @@ Following is my planned schedule for the course. It is incomplete at this point,
 | Mar 5   | *Spring Break - No School*                          |   |
 | Mar 8   | Neural Networks - Backpropagation                   |   |
 | Mar 10  | Building an ANN                                     |   |
-| Mar 12  | Convolutional Neural Networks                       |   |
-| Mar 15  | __Project__: Neural Network Classifiers             |   |
+| Mar 12  | __Project__: Neural Network Classifiers             |   |
+| Mar 15  | Convolutional Neural Networks                       |   |
 | Mar 17  | Entropy                                             |   |
 | Mar 19  | Decision Trees                                      |   |
 | Mar 22  | Random Forests                                      |   |

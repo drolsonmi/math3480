@@ -4,6 +4,7 @@ In this class, we will focus most of our attention on the following book:
 
 * Geron, Aurelien, [*Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/), 3rd Edition, 2022.
 * McKinney, Wes, [*Python for Data Analysis*](https://wesmckinney.com/book/), 3rd Edition, 2022. (__Book for MATH 3080__)
+* James, Gareth, et al., [*Introduction to Statistical Learning*](https://www.statlearning.com/), 2023.
 
 <!--![Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, 3rd Edition](https://m.media-amazon.com/images/I/51SLnCjnj-L._AC_SY200_QL15_.jpg)![https://wesmckinney.com/book/](https://wesmckinney.com/book/images/cover.png) ![https://mathfordata.github.io/assets/images/MathForData.png](https://mathfordata.github.io/) -->
 
